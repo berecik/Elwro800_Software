@@ -21,6 +21,7 @@ Oryginalne oprogramowanie systemowe **Elwro 800 Junior**, polskiego komputera sz
 | `dyski/CP-J 2.23 - system i narzedzia.dsk` | dysk systemowy CP/J 2.23: sieć, grafika GSJ, asembler, debuggery, edytor tekstu | `games/Elwro800/Dyski/` |
 | `dyski/Siec - start CP-J 2.23.dsk`, `dyski/Siec - start CP-J 2.24.dsk` | małe dyski, które uruchamiają CP/J przez sieć | `games/Elwro800/Dyski/` |
 | `siec/system223.net`, `siec/system224.net` | CP/J dla komputerów uczniowskich, wysyłany przez program `junetd` | `games/Elwro800/Siec/` |
+| `siec/GSJ.COM`, `siec/NOGSJ.COM` | sterownik grafiki GSJ, naprawiony: działa w CP/J 2.23 i 2.24 (oryginały są na dysku systemowym) | `games/Elwro800/Siec/Dysk A/` |
 
 Tych plików rdzeń nie potrzebuje; dokumentują sprzęt:
 

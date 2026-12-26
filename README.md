@@ -22,6 +22,7 @@ license does not cover it.
 | `dyski/CP-J 2.23 - system i narzedzia.dsk` | CP/J 2.23 system disk: network, GSJ graphics, assembler, debuggers, text editor | `games/Elwro800/Dyski/` |
 | `dyski/Siec - start CP-J 2.23.dsk`, `dyski/Siec - start CP-J 2.24.dsk` | small disks that start CP/J over the network | `games/Elwro800/Dyski/` |
 | `siec/system223.net`, `siec/system224.net` | CP/J for pupils' computers, sent by the `junetd` program | `games/Elwro800/Siec/` |
+| `siec/GSJ.COM`, `siec/NOGSJ.COM` | the GSJ graphics driver, repaired: works in CP/J 2.23 and 2.24 (the originals are on the system disk) | `games/Elwro800/Siec/Dysk A/` |
 
 The core does not need these; they are here to document the hardware:
 
