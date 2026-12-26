@@ -1,6 +1,6 @@
 # Legal notice: ROMs and disk images
 
-[Po polsku](#nota-prawna-rom-y-i-obrazy-dyskow)
+[Po polsku](#nota-prawna-rom-y-i-obrazy-dysków)
 
 This notice covers all files in `roms/`, `dyski/` and `siec/`. They are **not** covered by the GPL license of the
 [Elwro 800 Junior core](https://github.com/berecik/Elwro800_MiSTer).
